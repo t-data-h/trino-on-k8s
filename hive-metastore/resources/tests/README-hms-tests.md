@@ -21,7 +21,7 @@ and thus, are more suited for testing from a container.
 
 Build the container and push to a registry that the cluster can use
 ```sh
-imagename="quay.io/$USER/dev-python:3.11"
+imagename="quay.io/$USER/dev-python:3.12"
 nerdctl build . -f Containerfile -t $imagename
 nerdctl push $imagename
 ```

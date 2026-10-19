@@ -26,7 +26,7 @@ spec:
         fsGroup: 1000
       containers:
       - name: trino-coordinator
-        image: trinodb/trino:483
+        image: trinodb/trino:484
         imagePullPolicy: IfNotPresent
         ports:
         - name: http
@@ -115,7 +115,7 @@ spec:
           failureThreshold: 6
           successThreshold: 1
       - name: jmx-exporter
-        image: quay.io/tcarland/jmx_exporter:1.6.0_26.08.18
+        image: quay.io/tcarland/jmx_exporter:1.7.0_26.10.18
         imagePullPolicy: IfNotPresent
         securityContext: {}
         env: []

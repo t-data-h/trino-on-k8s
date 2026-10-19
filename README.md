@@ -190,7 +190,7 @@ running `make clean`.
 
 ## Trino CLI
 
-Trino CLI can be acquired [here](https://repo1.maven.org/maven2/io/trino/trino-cli/483/trino-cli-483-executable.jar)
+Trino CLI can be acquired [here](https://repo1.maven.org/maven2/io/trino/trino-cli/484/trino-cli-484-executable.jar)
 ```sh
 trino-cli --server 172.17.0.210:8080 --user trino --password --catalog hive --schema default
 ```
@@ -198,7 +198,7 @@ trino-cli --server 172.17.0.210:8080 --user trino --password --catalog hive --sc
 ## Trino JDBC
 
 The JDBC Driver can be acquired from the [Maven Central Repository](https://repo1.maven.org/maven2/io/trino/trino-jdbc/).
-The current deployment has been tested with [trino-483](https://repo1.maven.org/maven2/io/trino/trino-jdbc/483/trino-jdbc-483.jar).
+The current deployment has been tested with [trino-484](https://repo1.maven.org/maven2/io/trino/trino-jdbc/484/trino-jdbc-484.jar).
 
 
 ## LDAP
@@ -282,7 +282,7 @@ trino image.
         - name: trino
           volumeMounts:
           - name: truststore-vol
-            mountPath: /usr/lib/jvm/temurin/jdk-25+36/lib/security/cacerts
+            mountPath: /usr/lib/jvm/jdk-25.0+9/lib/security/cacerts
             subPath: truststore.jks
         volumes:
           - name: truststore-vol
@@ -291,9 +291,8 @@ trino image.
 ```
 
 Note that JDK Locations are often updated with each Trino Release.
-- *trino-476*  :  /usr/lib/jvm/temurin/jdk-24.0.1+9
-- *trino-477*  :  /usr/lib/jvm/temurin/jdk-24.0.2+12
 - *trino-478*  :  /usr/lib/jvm/jdk-25+36
 - *trino-479*  :  /usr/lib/jvm/jdk-25.0.1+8
 - *trino-480/1*:  /usr/lib/jvm/jdk-25.0.2+10
 - *trino-482/3*:  /usr/lib/jvm/jdk-25.0.3+9
+- *trino-484*  :  /usr/lib/jvm/jdk-25.0.4+7

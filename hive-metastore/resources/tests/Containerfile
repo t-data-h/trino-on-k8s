@@ -1,4 +1,4 @@
-ARG pyversion=3.11-slim-bookworm
+ARG pyversion=3.12-slim-bookworm
 FROM python:${pyversion}
 
 COPY requirements.txt .

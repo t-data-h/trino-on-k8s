@@ -40,4 +40,5 @@ krb5.conf
 *.jks
 *.crt
 *.cert
+*.pem
 *.key
