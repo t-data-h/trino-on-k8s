@@ -12,8 +12,8 @@ Email:   `tcarland at gmail dot com`
 ## Prerequisites:
 
 - Kubernetes  > 1.34 - Suggested version: 1.36
-- Kustomize  >= v5   - Suggested version: [v5.8.1](https://github.com/kubernetes-sigs/kustomize)
-- yq         >= v4+  - Suggested version: [v4.53.2](https://github.com/mikefarah/yq)
+- Kustomize  >= v5   - Suggested version: [v5.8.3](https://github.com/kubernetes-sigs/kustomize)
+- yq         >= v4+  - Suggested version: [v4.54.3](https://github.com/mikefarah/yq)
 - bash       >= v4+  - System package
 
 <br>
@@ -128,9 +128,7 @@ for details on building the image.  The *hive-init-schema.yaml* is
 still able to be used when adjusted for postgres, but the postgres
 image would still need roles applied.
 
-Note, support for using the MySQL Server was **DEPRECATED** as of `v25.10.31`
-and removed following that. Refer to tag `v25.10.04` for last supported mysql 
-manifests.
+Note, support for using the MySQL Server was **DEPRECATED** as of `v25.10.31`.
 
 <br>
 
