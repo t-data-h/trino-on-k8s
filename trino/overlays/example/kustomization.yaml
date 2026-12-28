@@ -44,7 +44,7 @@ patches:
                 mountPath: /etc/trino/catalog/postgres.properties
                 subPath: postgres.properties
               - name: trino-truststore-vol
-                mountPath: /usr/lib/jvm/jdk-25.0.4+7/lib/security/cacerts
+                mountPath: /usr/lib/jvm/25.0.5.1.2/lib/security/cacerts
                 subPath: truststore.jks
                 readOnly: true
               resources:
@@ -80,7 +80,7 @@ patches:
                 mountPath: /etc/trino/catalog/postgres.properties
                 subPath: postgres.properties
               - name: trino-truststore-vol
-                mountPath: /usr/lib/jvm/jdk-25.0.4+7/lib/security/cacerts
+                mountPath: /usr/lib/jvm/25.0.5.1.2/lib/security/cacerts
                 subPath: truststore.jks
                 readOnly: true
               resources:

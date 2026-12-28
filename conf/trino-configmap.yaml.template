@@ -80,7 +80,7 @@ data:
     iceberg.add-files-procedure.enabled=true
     hive.metastore.uri=thrift://hive-metastore.${HIVE_NAMESPACE}.svc.cluster.local:9083
     fs.s3.enabled=true
-    s3.endpoint=${S3_ENDPOINT}
+    s3.endpoint=${S3_INT_ENDPOINT}
     s3.path-style-access=true
     s3.max-connections=150
   jmx-exporter-config.yaml: |-

@@ -4,7 +4,7 @@
 #  source a secret.env with values needed.
 #
 PNAME=${0##*\/}
-VERSION="v26.12.12"
+VERSION="v26.12.20"
 
 binpath=$(dirname "$0")
 project=$(dirname "$(realpath "$binpath")")

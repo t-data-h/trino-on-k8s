@@ -293,4 +293,4 @@ Note that JDK Locations are often updated with each Trino Release.
 - *trino-479*  :  /usr/lib/jvm/jdk-25.0.1+8
 - *trino-480/1*:  /usr/lib/jvm/jdk-25.0.2+10
 - *trino-482/3*:  /usr/lib/jvm/jdk-25.0.3+9
-- *trino-484*  :  /usr/lib/jvm/jdk-25.0.4+7
+- *trino-484*  :  /usr/lib/jvm/25.0.5.1.2
